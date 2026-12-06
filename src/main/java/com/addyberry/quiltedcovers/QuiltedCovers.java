@@ -32,6 +32,7 @@ public class QuiltedCovers {
         QCItems.register(modEventBus);
         Integration.register();
         modEventBus.addListener(Integration::addBlockEntities);
+        modEventBus.addListener(Integration::addPoiTypes);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
