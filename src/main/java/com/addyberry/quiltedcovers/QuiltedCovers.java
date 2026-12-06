@@ -1,8 +1,11 @@
 package com.addyberry.quiltedcovers;
 
+import com.addyberry.quiltedcovers.common.Integration;
 import com.addyberry.quiltedcovers.core.registry.QCBlocks;
 import com.addyberry.quiltedcovers.core.registry.QCItems;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -27,6 +30,8 @@ public class QuiltedCovers {
 
         QCBlocks.register(modEventBus);
         QCItems.register(modEventBus);
+        Integration.register();
+        modEventBus.addListener(Integration::addBlockEntities);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
