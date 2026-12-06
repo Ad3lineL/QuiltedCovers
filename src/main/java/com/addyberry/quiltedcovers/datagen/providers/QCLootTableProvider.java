@@ -1,0 +1,28 @@
+package com.addyberry.quiltedcovers.datagen.providers;
+
+import com.addyberry.quiltedcovers.core.registry.QCBlocks;
+import net.minecraft.core.Holder;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.loot.BlockLootSubProvider;
+import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.level.block.Block;
+
+import java.util.Set;
+
+public class QCLootTableProvider extends BlockLootSubProvider {
+    public QCLootTableProvider(HolderLookup.Provider registries) {
+        super(Set.of(), FeatureFlags.REGISTRY.allFlags(), registries);
+    }
+
+    @Override
+    protected Iterable<Block> getKnownBlocks() {
+        return QCBlocks.BLOCKS.getEntries().stream().map(Holder::value)::iterator;
+    }
+
+    @Override
+    protected void generate() {
+        for (Block block : this.getKnownBlocks()) {
+            dropSelf(block);
+        }
+    }
+}
