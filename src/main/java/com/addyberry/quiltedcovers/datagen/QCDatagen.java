@@ -1,10 +1,7 @@
 package com.addyberry.quiltedcovers.datagen;
 
 import com.addyberry.quiltedcovers.QuiltedCovers;
-import com.addyberry.quiltedcovers.datagen.providers.QCBlockStateProvider;
-import com.addyberry.quiltedcovers.datagen.providers.QCBlockTagProvider;
-import com.addyberry.quiltedcovers.datagen.providers.QCItemModelProvider;
-import com.addyberry.quiltedcovers.datagen.providers.QCLootTableProvider;
+import com.addyberry.quiltedcovers.datagen.providers.*;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -35,6 +32,8 @@ public class QCDatagen {
 
         generator.addProvider(event.includeClient(), new QCBlockStateProvider(output, existingFileHelper));
         generator.addProvider(event.includeClient(), new QCItemModelProvider(output, existingFileHelper));
+
+        generator.addProvider(true, new QCRecipeProvider(output, lookupProvider));
 
     }
 }

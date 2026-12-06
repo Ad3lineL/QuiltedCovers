@@ -21,18 +21,11 @@ public class QCBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-        IntrinsicTagAppender<Block> pickaxeMinable = this.tag(BlockTags.MINEABLE_WITH_PICKAXE).replace(false);
         IntrinsicTagAppender<Block> axeMinable = this.tag(BlockTags.MINEABLE_WITH_AXE).replace(false);
-        IntrinsicTagAppender<Block> shovelMinable = this.tag(BlockTags.MINEABLE_WITH_SHOVEL).replace(false);
-        /*IntrinsicTagAppender<Block> hoeMinable = this.tag(BlockTags.MINEABLE_WITH_HOE).replace(false);
-        IntrinsicTagAppender<Block> swordMinable = this.tag(BlockTags.SWORD_EFFICIENT).replace(false);*/
-
         for (DeferredHolder<Block, ? extends Block> block : QCBlocks.BLOCKS.getEntries()) {
             String name = block.getRegisteredName().toLowerCase();
-            if (name.contains("dial") ||
-                name.contains("fossilized") ||
-                name.contains("geode")) {
-                pickaxeMinable.add(block.get());
+            if (name.contains("bed")) {
+                axeMinable.add(block.get());
             }
         }
     }

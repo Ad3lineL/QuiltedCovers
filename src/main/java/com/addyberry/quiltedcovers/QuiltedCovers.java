@@ -2,6 +2,7 @@ package com.addyberry.quiltedcovers;
 
 import com.addyberry.quiltedcovers.common.Integration;
 import com.addyberry.quiltedcovers.core.registry.QCBlocks;
+import com.addyberry.quiltedcovers.core.registry.QCCreativeModeTabs;
 import com.addyberry.quiltedcovers.core.registry.QCItems;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -30,6 +31,7 @@ public class QuiltedCovers {
 
         QCBlocks.register(modEventBus);
         QCItems.register(modEventBus);
+        QCCreativeModeTabs.register(modEventBus);
         Integration.register();
         modEventBus.addListener(Integration::addBlockEntities);
         modEventBus.addListener(Integration::addPoiTypes);

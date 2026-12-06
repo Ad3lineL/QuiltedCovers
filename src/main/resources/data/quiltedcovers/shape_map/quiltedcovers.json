@@ -1,0 +1,53 @@
+{
+  "priority": 400,
+  "add": {
+    "minecraft:white_bed": [
+      "quiltedcovers:quilted_white_bed"
+    ],
+    "minecraft:light_gray_bed": [
+      "quiltedcovers:quilted_light_gray_bed"
+    ],
+    "minecraft:gray_bed": [
+      "quiltedcovers:quilted_gray_bed"
+    ],
+    "minecraft:black_bed": [
+      "quiltedcovers:quilted_black_bed"
+    ],
+    "minecraft:brown_bed": [
+      "quiltedcovers:quilted_brown_bed"
+    ],
+    "minecraft:red_bed": [
+      "quiltedcovers:quilted_red_bed"
+    ],
+    "minecraft:orange_bed": [
+      "quiltedcovers:quilted_orange_bed"
+    ],
+    "minecraft:yellow_bed": [
+      "quiltedcovers:quilted_yellow_bed"
+    ],
+    "minecraft:lime_bed": [
+      "quiltedcovers:quilted_lime_bed"
+    ],
+    "minecraft:green_bed": [
+      "quiltedcovers:quilted_green_bed"
+    ],
+    "minecraft:cyan_bed": [
+      "quiltedcovers:quilted_cyan_bed"
+    ],
+    "minecraft:light_blue_bed": [
+      "quiltedcovers:quilted_light_blue_bed"
+    ],
+    "minecraft:blue_bed": [
+      "quiltedcovers:quilted_blue_bed"
+    ],
+    "minecraft:purple_bed": [
+      "quiltedcovers:quilted_purple_bed"
+    ],
+    "minecraft:magenta_bed": [
+      "quiltedcovers:quilted_magenta_bed"
+    ],
+    "minecraft:pink_bed": [
+      "quiltedcovers:quilted_pink_bed"
+    ]
+  }
+}

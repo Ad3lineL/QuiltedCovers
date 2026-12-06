@@ -15,7 +15,7 @@ public class QCItemModelProvider extends ItemModelProvider {
     @Override
     protected void registerModels() {
 
-        //this.basicItem(QCItems.FOSSILIZED_EGG);
+        //this.basicItem(QCItems.PILLOW);
 
     }
 

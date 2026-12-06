@@ -16,7 +16,7 @@ public class QCBlockStateProvider extends BlockStateProvider {
 
     @Override
     protected void registerStatesAndModels() {
-        //this.simpleBlockItem(AMETHYST_GEODE.get(), this.models().getExistingFile(this.modLoc(ModelProvider.BLOCK_FOLDER + "/amethyst_geode_north")));
+        //this.simpleBlockItem(PILLOW.get(), this.models().getExistingFile(this.modLoc(ModelProvider.BLOCK_FOLDER + "/pillow")));
     }
 
     public void flatBlockItem(Block block) {
