@@ -29,6 +29,7 @@ public class QCDatagen {
                 List.of(new LootTableProvider.SubProviderEntry(QCLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
         QCBlockTagProvider blockTags = new QCBlockTagProvider(output, lookupProvider, existingFileHelper);
         generator.addProvider(true, blockTags);
+        generator.addProvider(true, new QCItemTagProvider(output, lookupProvider, blockTags.contentsGetter(), existingFileHelper));
 
         generator.addProvider(event.includeClient(), new QCBlockStateProvider(output, existingFileHelper));
         generator.addProvider(event.includeClient(), new QCItemModelProvider(output, existingFileHelper));

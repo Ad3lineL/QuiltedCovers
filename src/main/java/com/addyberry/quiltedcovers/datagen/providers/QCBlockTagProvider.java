@@ -5,6 +5,7 @@ import com.addyberry.quiltedcovers.core.registry.QCBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -22,10 +23,16 @@ public class QCBlockTagProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         IntrinsicTagAppender<Block> axeMinable = this.tag(BlockTags.MINEABLE_WITH_AXE).replace(false);
+        IntrinsicTagAppender<Block> beds = this.tag(BlockTags.BEDS);
+
         for (DeferredHolder<Block, ? extends Block> block : QCBlocks.BLOCKS.getEntries()) {
             String name = block.getRegisteredName().toLowerCase();
             if (name.contains("bed")) {
                 axeMinable.add(block.get());
+            }
+
+            if (block.get() instanceof BedBlock) {
+                beds.add(block.get());
             }
         }
     }
